@@ -1,0 +1,109 @@
+*{
+    margin: 0;
+    padding:0;
+}
+body{
+    background-color: #BAB86C;
+    text-align: center;
+    /* background-image: url("tic.img.jpeg");
+    background-size: cover; */
+}
+.container{
+    height:70vh;   /*vh = veiw port height(jitna page ka size hoga uska 70%)*/
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.game{
+    height: 60vmin;
+    width: 60vmin;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5vmin;
+
+    
+}
+.box{
+    height: 18vmin;
+    width: 18vmin;
+    border-radius: 1rem;
+    border: none;
+    font-size: 8vmin;
+    color: #8B0000;
+    background-color: beige;
+    box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.4);
+
+    
+}
+.reset{
+    padding: 2vmin;
+    border-radius: 1rem;
+    border: none;
+    background-color: black;
+    color: white;
+
+}
+/* .reset{
+    padding: 2vmin;
+    border-radius: 1rem;
+    border: none;
+    background-color: black;
+    color: white;
+
+} */
+
+.reset1{
+    padding: 2vmin;
+    border-radius: 1rem;
+    border: none;
+    background-color: black;
+    color: white;
+
+}
+
+#msg{
+    color: beige;
+    font-size: 5vmin;
+}
+
+.msg-container{
+    height: 120vmin;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    
+    gap: 1rem;
+}
+
+.hide{
+    display: none;
+}
+ 
+.hide0{
+    display: none;
+}
+.start{
+    height: 80vmin;
+    display: flex;
+    flex-direction: column;
+    gap: 8rem;
+    justify-content: center;
+    align-items: center;
+
+}
+#para{
+    font-size: 10vmin;
+    text-align: center;
+}
+.startgame{
+    padding: 2.5vmin;
+    font-size: 1rem;
+    border-radius: 1rem;
+    border: none;
+    background-color: black;
+    color: white;
+   
+}
